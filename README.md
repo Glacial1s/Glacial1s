@@ -6,11 +6,6 @@
 
 ###
 
-<h2 align="left">Currently on:</h2>
-
-###
-
-<p align="left">- CTF<br>- Exploring full-stack development to build a CTF solving platform for the Vietnamese cybersecurity community, aiming to make learning and collaboration easier.</p>
 
 ###
 
